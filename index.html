@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Перевод скорости</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="app" class="card">
+    <h1>Перевод скорости</h1>
+
+    <div class="field">
+      <label for="speedKmh">Километры в час</label>
+      <input
+        id="speedKmh"
+        type="number"
+        v-model="speedKmh"
+        @focus="activeField = 'kmh'"
+        placeholder="км/ч"
+      >
+    </div>
+
+    <div class="field">
+      <label for="speedMs">Метры в секунду</label>
+      <input
+        id="speedMs"
+        type="number"
+        v-model="speedMs"
+        @focus="activeField = 'ms'"
+        placeholder="м/с"
+      >
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
